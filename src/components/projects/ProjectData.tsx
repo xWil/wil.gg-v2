@@ -27,10 +27,11 @@ export const projects: ProjectData[] = [
         description: "VLRScraper is a web-scraper and statistics analysis tool for VCT match data, sourced from VLR.",
         details: [
             {category: "Language", details: "Java, JavaFX, CSS"},
-            {category: "Database", details: "MySQL, SQLite"}
+            {category: "Database", details: "DuckDB"},
+            {category: "Testing", details: "JUnit, Mockito"}
         ],
         link: null,
-        images: ["/projects/vlrscraper/vlrscraper-player.png", "/projects/vlrscraper/vlrscraper-team.png", "/projects/vlrscraper/vlrscraper-leaderboard.png", "/projects/vlrscraper/vlrscraper-dashboard.png"]
+        images: ["/projects/vlrscraper/vlrscraper-scraper.png", "/projects/vlrscraper/vlrscraper-pipelines.png", "/projects/vlrscraper/vlrscraper-player.png", "/projects/vlrscraper/vlrscraper-search.png"]
     },
     {
         header: {icon: "/pfp.gif", alt: "Project icon", name: "xRunner"},
